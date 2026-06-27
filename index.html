@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Resculy — Check in. Stay safe.</title>
+<meta name="description" content="Resculy is the calm way to stay safe on the move. Share your live location, send a one-tap panic alert, and check in with the people you trust. Free. No account. No tracking.">
+<meta property="og:title" content="Resculy — Check in. Stay safe.">
+<meta property="og:description" content="Personal safety since 2017. Share live location, panic alerts, and check-ins with your trusted circle. Free iPhone app.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://marijathetrowl.github.io/resculy/">
+<style>
+  :root {
+    --bg: #0F0F1A;
+    --panel: #191928;
+    --indigo: #6C63E0;
+    --indigo-dark: #3A3A9E;
+    --coral: #E8553F;
+    --emerald: #1F9D6B;
+    --text: #EDEAF8;
+    --muted: #9A96B8;
+    --border: rgba(255,255,255,.08);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: radial-gradient(1400px 700px at 50% -5%, #1A1840 0%, var(--bg) 65%);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+
+  /* Nav */
+  nav { padding: 20px 0; display: flex; align-items: center; justify-content: space-between; }
+  .nav-brand { font-weight: 800; font-size: 20px; letter-spacing: -.3px;
+               background: linear-gradient(90deg, var(--indigo), #A89CF7); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .nav-link { color: var(--muted); text-decoration: none; font-size: 14px; font-weight: 600; }
+  .nav-link:hover { color: var(--text); }
+
+  /* Hero */
+  .hero { text-align: center; padding: 72px 0 56px; }
+  .hero-badge { display: inline-block; background: rgba(108,99,224,.15); border: 1px solid rgba(108,99,224,.3);
+                color: var(--indigo); border-radius: 20px; padding: 5px 14px; font-size: 13px; font-weight: 700;
+                letter-spacing: .5px; margin-bottom: 22px; }
+  h1 { font-size: clamp(38px, 8vw, 60px); font-weight: 900; letter-spacing: -1.5px; line-height: 1.05;
+       background: linear-gradient(135deg, #fff 40%, var(--indigo)); -webkit-background-clip: text; background-clip: text; color: transparent;
+       margin-bottom: 18px; }
+  .hero-sub { font-size: 18px; color: var(--muted); max-width: 520px; margin: 0 auto 36px; }
+  .hero-cta { display: inline-flex; align-items: center; gap: 8px;
+              background: var(--indigo-dark); color: #fff; text-decoration: none;
+              padding: 14px 28px; border-radius: 14px; font-weight: 700; font-size: 16px;
+              box-shadow: 0 4px 24px rgba(58,58,158,.45); transition: .15s; }
+  .hero-cta:hover { background: var(--indigo); box-shadow: 0 6px 32px rgba(108,99,224,.5); }
+  .hero-note { margin-top: 14px; font-size: 13px; color: var(--muted); }
+
+  /* Features */
+  .features { padding: 56px 0; }
+  .features h2 { font-size: 26px; font-weight: 800; margin-bottom: 28px; text-align: center; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .card { background: var(--panel); border: 1px solid var(--border); border-radius: 18px; padding: 24px; }
+  .card-icon { font-size: 30px; margin-bottom: 12px; }
+  .card h3 { font-size: 16px; font-weight: 700; margin-bottom: 6px; }
+  .card p { font-size: 14px; color: var(--muted); }
+  .card.panic { border-color: rgba(232,85,63,.25); }
+  .card.panic .card-icon { color: var(--coral); }
+
+  /* Privacy strip */
+  .privacy-strip { background: var(--panel); border: 1px solid var(--border); border-radius: 18px;
+                   padding: 28px 32px; margin: 0 0 56px; }
+  .privacy-strip h2 { font-size: 18px; font-weight: 800; margin-bottom: 14px; }
+  .privacy-list { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+  .privacy-list li { display: flex; align-items: flex-start; gap: 10px; font-size: 15px; color: var(--muted); }
+  .privacy-list li::before { content: "✓"; color: var(--emerald); font-weight: 800; flex-shrink: 0; margin-top: 1px; }
+
+  /* Footer */
+  footer { border-top: 1px solid var(--border); padding: 28px 0; text-align: center;
+           color: var(--muted); font-size: 13px; margin-top: 16px; }
+  footer a { color: var(--muted); text-decoration: none; }
+  footer a:hover { color: var(--text); }
+  .footer-links { display: flex; gap: 20px; justify-content: center; margin-bottom: 12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav>
+    <span class="nav-brand">Resculy</span>
+    <a class="nav-link" href="support/">Support</a>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-badge">Personal safety since 2017</div>
+    <h1>Check in.<br>Stay safe.</h1>
+    <p class="hero-sub">Tell a trusted person you got there safe — or reach them in one tap if you don't. Live location, panic alerts, and check-ins. Free. No account. No tracking.</p>
+    <a class="hero-cta" href="https://apps.apple.com/app/id1301300836">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+      Download on the App Store
+    </a>
+    <p class="hero-note">iPhone only &nbsp;·&nbsp; iOS 16+ &nbsp;·&nbsp; Free forever</p>
+  </section>
+
+  <section class="features">
+    <h2>Everything you need. Nothing you don't.</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="card-icon">📍</div>
+        <h3>Live Location</h3>
+        <p>Share a private link — your trusted contact watches your dot move in real time. No app needed on their end. Stops the moment you say you're safe.</p>
+      </div>
+      <div class="card panic">
+        <div class="card-icon" style="color:var(--coral);">🆘</div>
+        <h3>Panic</h3>
+        <p>One tap prepares a message with your live location for your trusted circle. One more tap sends. One tap calls. A built-in Fake Call helps you step away from an uncomfortable moment.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">⏱</div>
+        <h3>Watch Me</h3>
+        <p>Set a check-in timer before you head out. If you don't check in on time, your circle gets your last known location automatically.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">👥</div>
+        <h3>Trusted Circle</h3>
+        <p>Add up to 5 people. They need no account and no app — they just get a text. You choose who hears about a Watch Me, a Panic, or both.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="privacy-strip">
+    <h2>Private by design</h2>
+    <ul class="privacy-list">
+      <li>No account. No sign-up, ever.</li>
+      <li>No analytics, no ads, no tracking.</li>
+      <li>Your circle and settings live only on your device.</li>
+      <li>Live location passes through an ephemeral relay — never written to disk, never logged, vanishes when you stop sharing.</li>
+      <li>Apple labels this app: Data Not Collected.</li>
+    </ul>
+  </div>
+
+  <footer>
+    <div class="footer-links">
+      <a href="privacy/">Privacy Policy</a>
+      <a href="support/">Support</a>
+    </div>
+    &copy; 2026 Marija Gvozdenovic &middot; ROIDS software &middot; Personal safety since 2017
+  </footer>
+</div>
+</body>
+</html>
